@@ -1,0 +1,5 @@
+google-api-python-client==2.108.0
+google-auth==2.23.4
+google-auth-oauthlib==1.2.0
+pypdf==5.4.0
+python-telegram-bot>=21.10,<23

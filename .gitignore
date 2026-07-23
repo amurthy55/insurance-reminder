@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.env/
+
+# Logs
+logs/
+*.log
+
+# Sensitive configuration and credentials
+config.py
+google_token.json
+api-try-*.json
+client_secret_*.json
+*.credentials.json
+
+# Personal insurance documents and extracted data
+*.pdf
+*.csv
+*.txt
+!requirements.txt
+*.test.csv
+
+# OS files
+.DS_Store
+Thumbs.db

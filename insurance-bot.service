@@ -1,0 +1,15 @@
+[Unit]
+Description=Insurance Policy Telegram Bot
+After=network.target
+
+[Service]
+Type=simple
+User=vetrivel2-pi
+WorkingDirectory=/home/vetrivel2-pi
+Environment="PATH=/home/vetrivel2-pi/venv/bin"
+ExecStart=/home/vetrivel2-pi/venv/bin/python /home/vetrivel2-pi/insurance_bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
